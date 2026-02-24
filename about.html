@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  FranklinKao — about.html
+  Edit the <article> content below to update your bio.
+-->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="About Franklin Kao — software engineer, writer." />
+  <meta name="author" content="Franklin Kao" />
+  <meta property="og:type"        content="profile" />
+  <meta property="og:title"       content="About — FranklinKao" />
+  <meta property="og:description" content="About Franklin Kao — software engineer, writer." />
+  <meta name="twitter:card"  content="summary" />
+  <meta name="twitter:site"  content="@FranklinKao" />
+  <meta name="twitter:title" content="About — FranklinKao" />
+
+  <!-- Anti-flash: set theme before CSS loads -->
+  <script>
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var dark   = stored === 'dark' ||
+                   (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
+
+  <title>About — FranklinKao</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['-apple-system','BlinkMacSystemFont','"Segoe UI"','system-ui','"Helvetica Neue"','Arial','sans-serif'],
+            mono: ['ui-monospace','SFMono-Regular','"SF Mono"','Menlo','Consolas','"Liberation Mono"','monospace'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body>
+
+  <div id="site-header"></div>
+
+  <main id="main-content" class="main-content site-container">
+    <article class="prose" aria-labelledby="about-heading">
+
+      <h1 id="about-heading">About</h1>
+      <span class="post-meta">Franklin Kao — Software Engineer</span>
+
+      <!--
+        ─── EDIT YOUR BIO BELOW ──────────────────────────────────
+        Replace the placeholder text with your actual bio.
+        ─────────────────────────────────────────────────────────
+      -->
+      <p>
+        Hi, I'm Franklin. I build distributed systems, think about performance,
+        and occasionally write about what I learn along the way.
+      </p>
+
+      <p>
+        Currently working on <em>[your current role or project]</em>.
+        Previously at <em>[previous companies or projects]</em>.
+      </p>
+
+      <h2>What I care about</h2>
+      <ul>
+        <li>Systems reliability and observability</li>
+        <li>Performance at scale</li>
+        <li>Clear technical writing</li>
+        <li>Tools that stay out of the way</li>
+      </ul>
+
+      <h2>Find me</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/FranklinKao"
+             target="_blank" rel="noopener noreferrer">github.com/FranklinKao</a>
+        </li>
+        <li>
+          <a href="https://twitter.com/FranklinKao"
+             target="_blank" rel="noopener noreferrer">@FranklinKao on Twitter / X</a>
+        </li>
+        <li>
+          <a href="mailto:hello@FranklinKao.com">hello@FranklinKao.com</a>
+        </li>
+      </ul>
+
+    </article>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- QR Modal (included on every page so modal links work site-wide) -->
+  <div id="qr-modal" class="modal-backdrop"
+       role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button id="modal-close-btn" class="modal-close-btn"
+              onclick="closeModal()" aria-label="Close modal">×</button>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <div id="modal-qr-placeholder" class="qr-placeholder" aria-hidden="true"></div>
+      <img id="modal-qr-img" class="modal-qr-img"
+           src="" alt="" width="200" height="200" />
+      <p id="modal-hint" class="modal-hint"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

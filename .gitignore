@@ -1,0 +1,28 @@
+# ── OS & Editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── Node (if you later add a build step) ─────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ── Tailwind CLI output (generated, not source) ──────────────
+css/output.css
+
+# ── Environment & secrets ────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Deployment artefacts ─────────────────────────────────────
+dist/
+build/
